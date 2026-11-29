@@ -88,5 +88,7 @@
 
 &#x20;  pip install pyinstaller
 
-4\. 编译目标 ：python -m PyInstaller -F --noconsole --windowed -n "Nikki暖暖换服" -i "icon.ico" --add-data "icon.ico;." --add-data "cn;cn" --add-data "tw;tw" main.py
+4\. 在源码目录下（确保准备好 icon.ico、cn、tw 文件夹），执行以下命令打包：
+
+python -m PyInstaller -F --noconsole --windowed -n "Nikki暖暖换服" -i "icon.ico" --add-data "icon.ico;." --add-data "cn;cn" --add-data "tw;tw" main.py
 
