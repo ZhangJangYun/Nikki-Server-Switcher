@@ -34,8 +34,8 @@
 ## 🔧 技术原理解析
 
 《无限暖暖》的双服切换之所以令人头疼，是因为启动器对目录结构和配置要求极为严格：
-- 国服启动器只认 `InfinityNikki` 文件夹和 `"InfinityNikki Launcher"` 的配置。
-- 外服启动器只认 `InfinityNikkiGlobal` 文件夹和 `"InfinityNikkiGlobal Launcher"` 的配置。
+- 国服启动器只认 `"InfinityNikki Launcher"` 的配置。
+- 外服启动器只认 `"InfinityNikkiGlobal Launcher"` 的配置。
 - 决定你进入哪个服务器的，其实只是子目录下那个 1MB 大小的 `InfinityNikki.exe`。
 
 **本工具的执行逻辑如下：**
